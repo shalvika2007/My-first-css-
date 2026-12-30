@@ -1,0 +1,76 @@
+
+body {
+    background-color: #12121f;
+    font-family: Arial, sans-serif;
+    color: #e6e1f0;
+    margin: 30px;
+    line-height: 1.7;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #c9a7ff;
+    font-size: 42px;
+    text-decoration: underline;
+    margin-bottom: 30px;
+}
+
+/* Section headings */
+h2 {
+    color: #c9a7ff;
+    border-bottom: 2px solid #493768;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+/* Profile image */
+img {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #a47be5;
+    box-shadow: 0 0 20px #67469a;
+}
+
+/* Paragraphs */
+p {
+    font-size: 16px;
+    color: #d2cde0;
+}
+
+/* Lists */
+ol {
+    background-color: #1e1e30;
+    padding: 15px 40px;
+    border-radius: 10px;
+    width: fit-content;
+    border: 1px solid #39304f;
+}
+
+li {
+    padding: 5px;
+    color: #e6e1f0;
+}
+
+/* Links */
+a {
+    color: #d5a6ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ff9ed2;
+    text-decoration: underline;
+}
+
+/* Smooth selection colour */
+::selection {
+    background-color: #a47be5;
+    color: #12121f;
+}
